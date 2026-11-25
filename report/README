@@ -1,0 +1,28 @@
+# Report folder
+
+This folder is the written report. The Python program stays in the folders next to it (`main.py`, `ui/`, `tests/`). Do not put code in here.
+
+In VS Code, open the Explorer (top icon on the left bar) and expand `protocol_monitor`, then `report`. Each subfolder is one kind of material.
+
+```
+report/
+  README.md          this guide
+  report.md          the write-up you edit
+  figures/
+    screenshots/     pictures of the running window
+    diagrams/        the PC–converter drawing
+  evidence/          log files you quote in the write-up
+  references/        datasheets and links you cite
+```
+
+| Folder or file | What you put in it |
+|---|---|
+| `report.md` | The report text, one heading per section |
+| `figures/screenshots/` | Window captures: disconnected, connected, and a log with bytes |
+| `figures/diagrams/` | The PC and converter link drawing |
+| `evidence/` | Saved logs you discuss. Copy them out of `logs/` when you want them in the report |
+| `references/` | Converter page, chip notes, anything you cite |
+
+`logs/` next to this folder belongs to the running app. `report/evidence/` belongs to the report. Copy a log into `evidence/` when a section of `report.md` needs it, and leave the app folder as it is.
+
+Name screenshots by what they show, for example `disconnected.png`, `connected.png`, `bytes-to-pc.png`.

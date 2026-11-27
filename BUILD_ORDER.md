@@ -16,7 +16,7 @@ Work in the `protocol_monitor` folder. In VS Code, open a terminal with **Termin
 
 **Make:** `requirements.txt`
 
-It lists two packages: `pyserial` and `customtkinter`.
+It lists three packages: `pyserial`, `customtkinter` and `Pillow`.
 
 **Stop and check**
 
@@ -139,7 +139,7 @@ If another program already has the port, pass for the error path: it reports tha
 python main.py
 ```
 
-Pass: one light window, 1100 × 720, title **Protocol monitor**. You see a Disconnected pill, port and device as `—`, `9600 8N1`, Idle, a grey PC and converter with “Plug the converter into USB”, the log header, the sentence “No data on this link yet”, and the four buttons. Close the window. It should look finished, not like a blank form.
+Pass: one dark window, 1100 × 720, title **Protocol monitor**. You see a Disconnected pill, port and device as `—`, `9600 8N1`, Idle, a grey PC and converter with “Plug the converter into USB”, the log header, the sentence “No data on this link yet”, and the four buttons. Close the window. It should look finished, not like a blank form.
 
 Do not start step 9 until this window looks right.
 

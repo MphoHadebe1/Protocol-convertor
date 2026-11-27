@@ -103,6 +103,16 @@ The two tests need no converter. `port_watcher.py` prints Detected and Port lost
 - Traffic is whatever arrives on the chosen channel. Bytes on the other three channels are not shown.
 - To converter stays at 0 because this app only reads.
 
-## Make it a Windows app
+## Where the app is
 
-Double-click `build.bat`. It installs what it needs, builds the app and makes `dist\Protocol Monitor.zip`. Send that zip to the other PC, unzip it, and double-click `Protocol Monitor.exe` (keep the exe inside its folder). The other PC also needs the CH344 USB driver. Save log writes its files to a `logs` folder next to the exe. To use your own icon, put `app.ico` next to `build.bat` first.
+The app is already built. It is in the `dist` folder of the project:
+
+```
+dist\Protocol Monitor\Protocol Monitor.exe
+```
+
+Double-click `Protocol Monitor.exe` to open it. Keep the exe inside its `Protocol Monitor` folder, because it will not start if it is moved out on its own.
+
+To give the app to someone else, send `dist\Protocol Monitor.zip`. They unzip it and open `Protocol Monitor.exe`. Their PC also needs the CH344 USB driver, so the COM ports appear.
+
+Save log writes its CSV files to a `logs` folder next to the exe.
